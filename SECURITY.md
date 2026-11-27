@@ -1,9 +1,13 @@
 # Reporting a security issue
 
-Report suspected security issues privately to
-[support@qysley.se](mailto:support@qysley.se). Include the affected public
-URL, the observed behavior and the approximate time, with sensitive values
-removed. Keep passwords, tokens, credentials and customer data out of email
-and public GitHub issues.
+Report suspected security issues privately to support@qysley.se.
 
-Send privacy inquiries to [contact@qysley.se](mailto:contact@qysley.se).
+Include the affected skill version, a description of the issue, steps to reproduce it, and the observed behavior.
+
+Do not include passwords, tokens, credentials, or personal data in email or public GitHub issues.
+
+Please report vulnerabilities privately before public disclosure.
+
+Send privacy inquiries to contact@qysley.se.
+
+Official website: https://qysley.se/
