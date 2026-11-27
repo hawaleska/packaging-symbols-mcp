@@ -1,13 +1,22 @@
 Copyright (c) 2026 Kim Andreas Hawaleska. All rights reserved.
 
-This notice applies to the original PackagingSymbols MCP documentation in
-this repository. Permission to copy, modify or redistribute that material
-requires written authorization from the rights holder, subject to
-applicable law.
+This notice applies to the original QYSLEY PackagingSymbols
+documentation in this repository. Permission to copy, modify
+or redistribute that material requires written authorization
+from the rights holder, subject to applicable law and
+GitHub's Terms of Service.
 
-The PackagingSymbols MCP service and its implementation are proprietary.
-Use of the hosted service is governed by separate service terms.
-Third-party materials remain subject to their respective rights and reuse
-terms. See docs/DATA_SOURCES.md for source attribution.
+The QYSLEY PackagingSymbols AI Agent Skill and its original
+software implementation are proprietary.
+
+The commercial skill is distributed through Agensi and is
+subject to its applicable purchase and license terms.
+
+This repository contains public documentation only.
+No commercial software is distributed through this repository.
+
+Third-party materials remain subject to their respective
+rights and reuse terms. See docs/DATA_SOURCES.md for
+source attribution.
 
 Licensing and rights inquiries: contact@qysley.se
