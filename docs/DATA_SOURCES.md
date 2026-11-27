@@ -5,8 +5,8 @@ of Commission Decision 97/129/EC. These annexes cover plastics, paper and
 fibreboard, metals, wood, textiles, glass and composites. Unassigned
 numbers are outside the catalog. [Official Journal source](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A31997D0129)
 
-The service provides editorial descriptions, illustrative examples and
-translations. A code can identify a material assignment, but local sorting
+The skill provides editorial descriptions,
+illustrative examples and translations. A code can identify a material assignment, but local sorting
 instructions depend on how collection is organized where the item is used.
 For a composite, the full marking can also include `C/` and an abbreviation
 for the predominant material.
